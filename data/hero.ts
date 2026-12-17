@@ -1,6 +1,6 @@
 export const heroBanner = {
     backgroundImg:"/hero/bg-banner.webp",
-    bodegon:"/hero/bodegon.png",
+    bodegon:"/hero/bodegon.webp",
     badgeTxt:"Temporada de verano",
     title:"Protégete del sol todo el verano",
     description:"Hasta 30% de descuento en protectores solares, after sun y cuidado de la piel.",
