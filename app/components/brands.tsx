@@ -15,7 +15,6 @@ export default function Brands(){
             <div className="max-w-7xl w-full grid gap-13 px-5 xl:px-0">
                 <Title title="Nuestras marcas destacadas"/>
                 <div className="grid grid-cols-1 gap-[16px]">
-
                     <div className="grid lg:grid-cols-2 gap-[16px]">
                         {brands.slice(0,2).map((br,i)=>(
                             <a key={i} href={br.url}>
@@ -31,6 +30,9 @@ export default function Brands(){
                         ))}
                     </div>
                     
+                </div>
+                <div className="flex justify-center">
+                    <a href="https://www.cruzverde.cl/" className="btn btn-secondary">Ver todas las marcas</a>
                 </div>
 
             </div>
