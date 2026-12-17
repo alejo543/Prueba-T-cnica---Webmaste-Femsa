@@ -1,0 +1,1 @@
+export const alertTxt = "🛵 Entregamos en 2 horas si compras hasta las 17:00 horas - Envío gratis en compras por sobre $45.000"
