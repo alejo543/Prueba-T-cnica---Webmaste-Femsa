@@ -19,6 +19,7 @@ export default function ProductList(){
                 <div className="flex lg:justify-center w-full gap-[12px] no-scrollbar overflow-x-auto py-2">
                 {tabs.map((tb) => (
                     <button
+                    aria-label={`productos de la categoria ${tb.label}`}
                     key={tb.value}
                     onClick={() => setCategorySelected(tb.value)}
                     aria-pressed={categorySelected === tb.value}
@@ -62,6 +63,7 @@ export default function ProductList(){
                                 <button
                                     onClick={showMore}
                                     disabled={!hasMore}
+                                    aria-label="Mostar mas productos"
                                     className="btn btn-secondary disabled:cursor-not-allowed"
                                 >
                                     <span className="flex gap-2 items-center">

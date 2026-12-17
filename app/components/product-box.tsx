@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export default function ProductBox(p:Product){
     return(
-    <div className="overflow-hidden rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.16)] flex flex-col h-full border hover:border-[#009739] transition-color duration-200">
+    <article className="overflow-hidden rounded-xl shadow-[0_1px_4px_rgba(0,0,0,0.16)] flex flex-col h-full border hover:border-[#009739] transition-color duration-200">
         {
             p.offer&&(
                 <div className="bg-[#78D64B] text-[#0B4D1E] text-[13px] font-bold text-center grid py-1 h-8 items-center justify-centrer">
@@ -65,7 +65,7 @@ export default function ProductBox(p:Product){
                     
                 </div>
             </div>
-            <button className="btn btn-primary flex items-center justify-center w-full" disabled={p.inStock ? false : true}>
+            <button aria-label={p.inStock ? "Producto con stock" : "Producto con stock agostado"} className="btn btn-primary flex items-center justify-center w-full" disabled={p.inStock ? false : true}>
                 <span className="flex items-center justify-center  gap-3 ">
                     {
                         p.inStock ? 
@@ -76,10 +76,9 @@ export default function ProductBox(p:Product){
                         :
                         <>Sin stock</>
                     }
-                    
                 </span>
             </button>
         </div>
-    </div>
+    </article>
     )
 }

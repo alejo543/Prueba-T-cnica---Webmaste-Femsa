@@ -40,7 +40,7 @@ export default function Menu(){
                                 key={i}
                                 className={`group relative flex h-auto items-center py-[25px]  font-medium cursor-pointer transition-colors duration-200 hover:text-accent-cv ${isActive ? "text-accent-cv" : ""}`}
                             >
-                                <a href={item.href} className="w-full h-auto">
+                                <a href={item.href} className="w-full h-auto" aria-label={item.label}>
                                     {item.label}
                                 </a>
 

@@ -97,6 +97,7 @@ export default function SunscreenQuiz({ onAddToCart }: SunscreenQuizProps) {
                 key={option.value}
                 type="button"
                 role="radio"
+                aria-label={option.value}
                 aria-checked={checked}
                 onClick={() => setAnswers((prev) => ({ ...prev, [question.id]: option.value }))}
                 className={cn(
@@ -125,6 +126,7 @@ export default function SunscreenQuiz({ onAddToCart }: SunscreenQuizProps) {
           <Button
             type="button"
             variant="ghost"
+            aria-label="volver al paso anterior"
             disabled={step === 0}
             onClick={() => setStep((s) => s - 1)}
             className="px-2 font-semibold text-accent-cv hover:bg-transparent hover:text-[#0B5D4E] disabled:text-[#9AA5A1]"
@@ -135,6 +137,7 @@ export default function SunscreenQuiz({ onAddToCart }: SunscreenQuizProps) {
 
           <Button
             type="button"
+            aria-label="Siguiente paso"
             disabled={!selected}
             onClick={goNext}
             className="h-12 btn btn-primary"

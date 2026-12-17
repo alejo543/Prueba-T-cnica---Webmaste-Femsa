@@ -19,7 +19,7 @@ export default function MenuMobile(){
     
     return(
         <Drawer swipeDirection="left" showSwipeHandle>
-            <DrawerTrigger render={<button className={`lg:hidden text-accent-cv`} ><Menu/></button>} />
+            <DrawerTrigger render={<button className={`lg:hidden text-accent-cv`} aria-label="Abrir Menu mobile" ><Menu/></button>} />
             <DrawerContent>
                 <DrawerHeader >
                     <div className="grid grid-cols-8 items-center">
